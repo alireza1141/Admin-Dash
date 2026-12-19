@@ -61,7 +61,7 @@ const LoginPage = () => {
               value={data.email}
               type="email"
               placeholder="Enter Email Address..."
-              className="p-3 lg:px-4 px-15 border w-full border-gray-300 rounded-3xl focus:outline-none"
+              className="p-3 lg:px-4  border w-full border-gray-300 rounded-3xl focus:outline-none"
             />
             <input
               name="password"

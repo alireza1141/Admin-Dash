@@ -24,7 +24,7 @@ const Header = () => {
   return (
     <>
       <div className="relative">
-        <header className="flex justify-between items-center px-7 py-2 shadow-md ">
+        <header className="flex justify-between items-center px-5 md:px-7 py-2 shadow-md ">
           <div className="md:flex items-center p-2 rounded-lg lg:w-[30%] hidden">
             <input
               type="text"

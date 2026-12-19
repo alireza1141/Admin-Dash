@@ -67,7 +67,7 @@ const RegisterPage = () => {
 
   return (
     <div className="bg-[#4e73df] h-screen  flex justify-center ">
-      <div className="bg-white  grid lg:grid-cols-2 items-center mt-10 justify-center gap-7 p-6 md:p-10 rounded-lg  md:w-[55%] w-[70%] lg:w-[80%] lg:h-[60%] h-[60%]">
+      <div className="bg-white  grid lg:grid-cols-2 items-center mt-10 justify-center gap-7 p-6 md:p-10 rounded-lg  md:w-[55%] w-[75%] lg:w-[80%] lg:h-[60%] h-[80%]">
         <div className="w-full lg:block hidden">
           <Image
             src={"/AddUser.svg"}

@@ -18,6 +18,7 @@ const Header = () => {
   const [show, setShow] = useState(false);
 
   function HandleHeader() {
+    setShow(!show);
     setOpen(false);
   }
 
@@ -36,7 +37,7 @@ const Header = () => {
             </button>
           </div>
 
-          <button onClick={() => setShow(!show)} className="pl-1">
+          <button onClick={HandleHeader} className="pl-1">
             <TextAlignJustify className="text-[#4e73df] md:hidden" size={18} />
           </button>
 

@@ -20,7 +20,7 @@ export default function Home() {
           <small className="text-white ">Generate Report</small>
         </button>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 px-5 md:px-7 pb-5 pt-0 w-full">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 px-5 md:px-7 pb-4 pt-0 w-full">
         {stats.map((stat) => (
           <StatsCard
             key={stat.id}
@@ -31,7 +31,7 @@ export default function Home() {
           />
         ))}
       </div>
-      <div className="grid  lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-5 py-3 px-5 md:px-7">
+      <div className="grid lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-5 py-3 px-5 md:px-7">
         <div>
           <EarningsChart />
         </div>
